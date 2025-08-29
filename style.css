@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+
+.main {
+    background-color: white;
+    border-radius: 15px;
+    width: 100%;
+    padding-left: 30px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    display: flex;
+    padding-right: 30px;
+}
+
+.mainhead {
+    float: left;
+    width: 50%;
+}
+
+.div2 {
+    display: flex;
+    width: 100%;
+}
+.div2left {
+    float: left;
+    width: 50%;
+}
+
+.div2leftchild {
+     float: left;
+    width: 40%;
+    height: 50%;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.divhour {
+    float: left;
+    width: 15%;
+}
